@@ -22,31 +22,59 @@ Melambai, menunjuk, memegang kartu, memegang pil, jempol, berjalan, melompat kec
 - Animasi karakter dan elemen di dalam bingkai/layar aman, tidak keluar frame.
 
 ## Berkas referensi
-Folder: `~/workspace/ai-content-studio/produksi/karakter-dayita-sheet/` (PNG latar transparan hasil potongan character sheet 3D)
-- 01-tampak-depan.png
-- 02-tampak-samping.png
-- 03-tampak-belakang.png
-- 04-ekspresi-senyum.png
-- 05-ekspresi-kaget.png
-- 06-ekspresi-berpikir.png
-- 07-ekspresi-semangat.png
-- 08-ekspresi-menunjuk.png
-- 09-ekspresi-marah.png
-- 10-ekspresi-sedih.png
-- 11-ekspresi-menangis.png
-- 12-ekspresi-kaget-besar.png
-- 13-pose-melambai-setengah-badan.png
-- 14-pose-memegang-kartu-setengah-badan.png
-- 15-pose-menunjuk-setengah-badan.png
+Folder gambar besar: `~/workspace/ai-content-studio/produksi/karakter-dayita-besar-png/` (25 PNG ukuran besar per gambar, menggantikan potongan character sheet kecil)
+- 01-pose-melambai-badan-utuh.png
+- 02-ekspresi-kaget-besar.png
+- 03-pose-menunjuk-badan-utuh.png
+- 04-ekspresi-menangis.png
+- 05-ekspresi-senyum.png
+- 06-ekspresi-marah.png
+- 07-pose-berpikir-badan-utuh.png
+- 08-pose-jempol-badan-utuh.png
+- 09-pose-berjalan-badan-utuh.png
+- 10-tampak-belakang-badan-utuh.png
+- 11-pose-melompat-badan-utuh.png
+- 12-pose-memegang-kartu-setengah-badan.png
+- 13-ekspresi-sedih.png
+- 14-ekspresi-semangat.png
+- 15-tampak-depan-badan-utuh.png
 - 16-pose-memegang-pil-setengah-badan.png
-- 17-pose-jempol-setengah-badan.png
-- 18-pose-melambai-badan-utuh.png
-- 19-pose-menunjuk-badan-utuh.png
-- 20-pose-memegang-kartu-badan-utuh.png
-- 21-pose-jempol-badan-utuh.png
-- 22-pose-berjalan-badan-utuh.png
-- 23-pose-melompat-badan-utuh.png
-- 24-pose-berpikir-badan-utuh.png
+- 17-ekspresi-berpikir.png
+- 18-ekspresi-menunjuk.png
+- 19-pose-melambai-setengah-badan.png
+- 20-pose-jempol-setengah-badan.png
+- 21-tampak-samping-badan-utuh.png
+- 22-ekspresi-kaget.png
+- 23-pose-menunjuk-setengah-badan.png
+- 24-pose-memegang-kartu-badan-utuh.png
 - 25-pose-semangat-badan-utuh.png
 
 Character sheet utuh: `~/workspace/ai-content-studio/produksi/media-generation-tambahkan-pose-badan-utuh-pada-0-f14db574-dfe5-4a2c-a338-2a04d125dd72.webp`
+
+## Keterangan memilih karakter untuk Claude
+- 01 melambai utuh: pembuka, sapaan.
+- 02 kaget besar: hook masalah mengejutkan.
+- 03 menunjuk utuh: menunjuk tools/kartu.
+- 04 menangis: masalah berat, gagal.
+- 05 senyum: solusi, hasil baik.
+- 06 marah: kesal, masalah menyebalkan.
+- 07 berpikir utuh: mempertimbangkan, memilih.
+- 08 jempol utuh: persetujuan, penutup positif.
+- 09 berjalan: perjalanan, proses.
+- 10 belakang: pergi, transisi keluar.
+- 11 melompat: perayaan, gratis, berhasil.
+- 12 kartu setengah: menampilkan tools/kartu UI.
+- 13 sedih: masalah ringan, kecewa.
+- 14 semangat: ajakan, energi.
+- 15 depan netral: perkenalan karakter.
+- 16 pill setengah: menampilkan pill kata kunci.
+- 17 berpikir kepala: close-up ragu.
+- 18 menunjuk kepala: close-up menunjuk teks.
+- 19 melambai setengah: sapaan dekat.
+- 20 jempol setengah: persetujuan dekat.
+- 21 samping: profil, berjalan diam.
+- 22 kaget kecil: terkejut ringan.
+- 23 menunjuk setengah: menunjuk dekat.
+- 24 kartu utuh: presentasi tools.
+- 25 semangat utuh: penutup, CTA.
+SFX pelan di bawah voiceover: pop saat karakter/pill muncul, whoosh saat kartu bergerak, klik saat tombol ditekan, ding saat hasil/gratis muncul.
